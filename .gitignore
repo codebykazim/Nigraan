@@ -1,3 +1,7 @@
+# secrets (restored after malware tampering)
+.env
+.env.*
+
 # ---------------------------------------------------------------- runtime data
 # The database holds real accounts, password hashes and live auth tokens.
 # events.jsonl holds location history. Neither belongs in a public repo.
@@ -9,8 +13,6 @@ server/*.db-shm
 events.jsonl
 
 # ------------------------------------------------------------------- secrets
-.env
-.env.*
 !.env.example
 # nigehban-app/google-services.json is deliberately NOT ignored. It is Firebase
 # *client* config, not a credential -- the API key inside is restricted to the
