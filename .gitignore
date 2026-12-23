@@ -1,3 +1,7 @@
+# secrets (restored after malware tampering)
+.env
+.env.*
+
 # ---------------------------------------------------------------- runtime data
 # The database holds real accounts, password hashes and live auth tokens.
 # events.jsonl holds location history. Neither belongs in a public repo.
@@ -89,4 +93,3 @@ desktop.ini
 npm-debug.log*
 yarn-error.log*
 files.zip
-config.bat
